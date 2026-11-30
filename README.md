@@ -1,6 +1,6 @@
 ### Hi, I'm Naseem 👋
 
-I am an aspiring **Software & Web Developer** focused on building practical, client-side web tools and browser extensions. Currently in **[Your Stage, e.g., High School / University / Early Career]**, I am continuously developing my engineering skills and exploring modern software practices.
+I am an aspiring **Software & Web Developer** focused on building practical, client-side web tools and browser extensions, I am continuously developing my engineering skills and exploring modern software practices.
 
 - 🌱 **Currently Learning:** Algorithms, Data Structures, System Design, and modern web frameworks.
 - 🤖 **AI-Driven Development:** Actively integrating AI tools into my workflow to accelerate prototyping, code optimization, and problem-solving.

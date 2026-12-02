@@ -7,4 +7,4 @@ I am an aspiring **Software & Web Developer** focused on building practical, cli
 - 🛠️ **Tech Stack:** JavaScript (ES6+), HTML5, CSS3, Browser Extensions (Chrome/Brave), and Web APIs (WebHID, Web Gamepad).
 - 🎯 **Goal:** Growing as a developer and contributing to real-world, impactful software projects.
 
-📫 **Contact:** nasim.acc.official@proton.me
+📫 **Contact:** n10s.exe.official.account@proton.me
